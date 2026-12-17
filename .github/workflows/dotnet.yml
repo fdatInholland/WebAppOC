@@ -26,4 +26,4 @@ jobs:
           context: .
           file: ./Dockerfile
           push: true
-          tags: ${{ vars.DOCKERHUB_USERNAME }}/WeatherForecast:latest
+          tags: ${{ vars.DOCKERHUB_USERNAME }}/weatherforecast:latest
